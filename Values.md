@@ -1,6 +1,18 @@
 ## Participation
 Who is doing what?
 
+### Types of Participation
+* Interest (Popularity)
+* Contributing
+
+### Types of Participants
+* Individuals
+* Organizations
+* Drive-by
+* Core/Mature
+* Newbie
+
+### Resources
 * From a previous project, I should move it here - https://github.com/BonnyCI/mateys-ahoy/wiki/Participation-Metrics-Research
 
 ## Influence
