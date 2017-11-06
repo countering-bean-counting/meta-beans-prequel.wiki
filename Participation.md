@@ -1,6 +1,6 @@
-## Code
+## Contributing
 
-### Commits
+### Code
 * Engagement Lifetime (via Commit Interval)
   * Frequency of months with at least one commit
   * How long + How consistently does the org engage?
