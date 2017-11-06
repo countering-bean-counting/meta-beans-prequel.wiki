@@ -1,6 +1,8 @@
 ## Contributing
 
 ### Code
+
+#### Commits
 * Engagement Lifetime (via Commit Interval)
   * Frequency of months with at least one commit
   * How long + How consistently does the org engage?
@@ -14,6 +16,22 @@
   * Rate of percent change in commit frequency
   * How much more (or less) engagement is needed to maintain current proportions?
 
+#### Pull Requests
+
+### Support
+
+#### IssueEvents
+
+### Community
+
+#### Mailing List
+
+#### IRC
+
+#### Meetups
+
+#### Conferences
+
 ## Interest
 
 ### Views
@@ -24,7 +42,9 @@
 
 ### Forks
 
-## Consumption
+### Blogs
+
+## Consuming
 
 ### Downloads
 
