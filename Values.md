@@ -1,27 +1,36 @@
 ## Participation
-Who (macro) is doing what?
+How much of what is being done? (macro view)
 
 ### Types of Participation
 * Interest (Popularity)
+* Consuming
 * Contributing
   * Code
   * Support
   * Community (Social)
-* Consuming
 
 ### Types of Participants
-* Individuals
-* Organizations
 * Drive-by
-* Core/Mature
-* Newbie
-* Projects/Repos
+* Established
+* Core
+* New
+* User
 
 ### Resources
 * From a previous project, I should move it here - https://github.com/BonnyCI/mateys-ahoy/wiki/Participation-Metrics-Research
 
 ## Influence
-Who (micro) is doing how much?
+Who is doing what? (micro view)
+
+### Types of Influencers
+* Organizations
+* Individuals
+
+### Influence Activities
+* Contributing
+  * Code
+  * Support
+  * Community (Social)
 
 ## Innovation
 What is being done where?
