@@ -11,6 +11,7 @@ Who is doing what?
 * Drive-by
 * Core/Mature
 * Newbie
+* Projects/Repos
 
 ### Resources
 * From a previous project, I should move it here - https://github.com/BonnyCI/mateys-ahoy/wiki/Participation-Metrics-Research
