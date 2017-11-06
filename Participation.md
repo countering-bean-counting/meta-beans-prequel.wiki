@@ -14,3 +14,21 @@
   * Rate of percent change in commit frequency
   * How much more (or less) engagement is needed to maintain current proportions?
 
+## Interest
+
+### Views
+* WatchEvents (stars) - How many people are looking at my code?
+* Traffic (permissions limitations) - How many people are looking at my code?
+
+### Clones
+
+### Forks
+
+## Consumption
+
+### Downloads
+
+### Depends-on
+
+### Re-use (Ancestry)
+
