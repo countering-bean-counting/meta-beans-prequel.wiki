@@ -1,5 +1,5 @@
 ## Participation
-Who is doing what?
+Who (macro) is doing what?
 
 ### Types of Participation
 * Interest (Popularity)
@@ -21,7 +21,7 @@ Who is doing what?
 * From a previous project, I should move it here - https://github.com/BonnyCI/mateys-ahoy/wiki/Participation-Metrics-Research
 
 ## Influence
-Who is doing how much?
+Who (micro) is doing how much?
 
 ## Innovation
 What is being done where?
