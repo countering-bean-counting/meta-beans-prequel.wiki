@@ -4,6 +4,7 @@ Who is doing what?
 ### Types of Participation
 * Interest (Popularity)
 * Contributing
+* Consuming
 
 ### Types of Participants
 * Individuals
