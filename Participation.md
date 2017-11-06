@@ -1,3 +1,5 @@
+Key difference from Influence - Participation focuses on HOW MUCH
+
 ## Interest
 
 ### Views
