@@ -1,3 +1,5 @@
+Key Difference from "Participation" - Influence focuses on WHO
+
 ## Contributing
 
 ### Code
