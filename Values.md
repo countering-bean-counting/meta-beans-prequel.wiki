@@ -22,3 +22,9 @@ How much of what is being done?
 
 ## Innovation
 What is being done where?
+
+### Resources
+* Survey paper on Program Synthesis: http://www.nowpublishers.com/article/DownloadSummary/PGL-010
+* https://github.com/Microsoft/prose
+* Learning from "big code" (Software Reliability Lab): http://www.srl.inf.ethz.ch/raychev.php
+* DeepCode Startup: https://uclmr.github.io/nampi/talk_slides/vechev-nampi.pdf
