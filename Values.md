@@ -14,7 +14,7 @@ How much of what is being done? (macro view)
 * Established
 * Core
 * New
-* User
+* Consumer
 
 ### Resources
 * From a previous project, I should move it here - https://github.com/BonnyCI/mateys-ahoy/wiki/Participation-Metrics-Research
