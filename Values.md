@@ -4,9 +4,9 @@ Who is doing what?
 ### Types of Participation
 * Interest (Popularity)
 * Contributing
- * Code
- * Support
- * Community (Social)
+  * Code
+  * Support
+  * Community (Social)
 * Consuming
 
 ### Types of Participants
