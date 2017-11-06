@@ -1,5 +1,5 @@
 ## Participation
-How much of what is being done? (macro view)
+How much of what is being done? (macro view - focuses on HOW MUCH)
 
 ### Types of Participation
 * Interest (Popularity)
@@ -20,7 +20,7 @@ How much of what is being done? (macro view)
 * From a previous project, I should move it here - https://github.com/BonnyCI/mateys-ahoy/wiki/Participation-Metrics-Research
 
 ## Influence
-Who is doing what? (micro view)
+Who is doing what? (micro view - focuses on WHO)
 
 ### Types of Influencers
 * Organizations
