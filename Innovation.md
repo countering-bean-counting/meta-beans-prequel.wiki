@@ -5,3 +5,6 @@
 * Gassmann, Oliver, Ellen Enkel, and Henry Chesbrough. "The future of open innovation." R&d Management 40.3 (2010): 213-221.
 * Gassmann, Oliver, and Ellen Enkel. "Towards a theory of open innovation: three core process archetypes." (2004).
 * Van de Vrande, Vareska, et al. "Open innovation in SMEs: Trends, motives and management challenges." Technovation 29.6 (2009): 423-437.
+* Hippel, Eric von, and Georg von Krogh. "Open source software and the “private-collective” innovation model: Issues for organization science." Organization science 14.2 (2003): 209-223.
+* Von Krogh, Georg, Sebastian Spaeth, and Karim R. Lakhani. "Community, joining, and specialization in open source software innovation: a case study." Research Policy 32.7 (2003): 1217-1241.
+* Chesbrough, Henry, Wim Vanhaverbeke, and Joel West, eds. Open innovation: Researching a new paradigm. Oxford University Press on Demand, 2006.
