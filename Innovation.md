@@ -1,15 +1,14 @@
 ## Long Term Benefit of Open Source Investment to Organizations
-1. Open source provides a platform for open collaboration.
-1. Open collaboration leads to more effective innovation than independent silos.
-  1. Cross-organization collaboration distributes burden of supporting the skills, expertise, and resources among many organizations.
-  1. Multiple perspectives are considered.
-  1. Diverse interests create a level playing field.
-  1. Access to expertise and knowledge unavailable in ones own organization alone.
-1. Therefore, the benefits of open source are increased expertise and access to key technological innovations. 
-  1. Additional benefits outside of this scope:
-   1. Representation of interests
-   1. Outreach, visibility, reputation
-
+* Open source provides a platform for open collaboration.
+* Open collaboration leads to more effective innovation than independent silos.
+  * Cross-organization collaboration distributes burden of supporting the skills, expertise, and resources among many organizations.
+  * Multiple perspectives are considered.
+  * Diverse interests create a level playing field.
+  * Access to expertise and knowledge unavailable in ones own organization alone.
+* Therefore, the benefits of open source are increased expertise and access to key technological innovations. 
+  * Additional benefits outside of this scope:
+  * Representation of interests
+  * Outreach, visibility, reputation
 
 ## Open R&D + Open Innovation
 
