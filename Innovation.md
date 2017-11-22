@@ -7,8 +7,8 @@
   * Access to expertise and knowledge unavailable in ones own organization alone.
 * Therefore, the benefits of open source are increased expertise and access to key technological innovations. 
   * Additional benefits outside of this scope:
-  * Representation of interests
-  * Outreach, visibility, reputation
+   * Representation of interests
+   * Outreach, visibility, reputation
 
 ## Open R&D + Open Innovation
 
